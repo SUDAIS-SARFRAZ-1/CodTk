@@ -88,7 +88,7 @@ export function StudioCard() {
         </li>
         <li>
           <span className="ab-dot" />
-          Replies within 24 hours, Monday to Saturday
+          Replies within 24 hours, any day
         </li>
       </ul>
     </aside>

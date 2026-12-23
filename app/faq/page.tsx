@@ -48,11 +48,11 @@ const FAQS: FaqItem[] = [
     answer: (
       <>
         Send us a message through the <Link className="ctk-link" href="/contact">contact form</Link>, WhatsApp ({WHATSAPP_NUMBER_DISPLAY}) or
-        email ({BUSINESS_EMAIL}). An engineer reads every message and replies within 24 hours, Monday to Saturday, with
+        email ({BUSINESS_EMAIL}). An engineer reads every message and replies within 24 hours, any day, with
         questions, an approach and a quote.
       </>
     ),
-    plainText: `Send us a message through the contact form at codtk.com/contact, WhatsApp (${WHATSAPP_NUMBER_DISPLAY}) or email (${BUSINESS_EMAIL}). An engineer reads every message and replies within 24 hours, Monday to Saturday, with questions, an approach and a quote.`,
+    plainText: `Send us a message through the contact form at codtk.com/contact, WhatsApp (${WHATSAPP_NUMBER_DISPLAY}) or email (${BUSINESS_EMAIL}). An engineer reads every message and replies within 24 hours, any day, with questions, an approach and a quote.`,
   },
 ];
 

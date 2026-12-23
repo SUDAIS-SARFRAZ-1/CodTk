@@ -25,7 +25,7 @@ describe("contact emails", () => {
     const { html, text } = confirmationEmail("Ayesha Khan");
     for (const body of [html, text]) {
       expect(body).toContain("Hi Ayesha,");
-      expect(body).toContain("within 24 hours, Monday to Saturday");
+      expect(body).toContain("within 24 hours, any day");
     }
   });
 

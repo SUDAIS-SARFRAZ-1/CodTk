@@ -32,7 +32,7 @@ It also serves as a live demo of the team's work, so it must be fast, accessible
 - **Market:** Pakistan first, international (US/UK/EU/Gulf) second.
 - **Audience, in priority order:** startup founders (MVPs), SMBs and local businesses, then enterprises/agencies later (once registered and with client work), recruiters/partners as secondary.
 - **Why CodTK (hero and "Why CodTK" copy):** "Work directly with the engineers who build your product: clear scope, honest timelines and modern code, from a team that answers fast."
-- **Response promise:** reply within 24 hours, Monday to Saturday (PKT).
+- **Response promise:** reply within 24 hours, any day.
 - **Target keywords:** "software development company", "custom software development", "MERN stack development agency". Since 2026-12-23 the site names no location (founder's decision): "Lahore" and "Pakistan" appear only in the Privacy Policy and Terms, which keep the real jurisdiction.
 - **Reference sites:** Devsinc, Systems Limited, NetSol. Borrow their structure (one clear hero promise with one primary CTA, services grid, case-study cards, closing CTA banner). Do not copy their stats walls, logo and award grids, or heavy "AI-native" wording. CodTK's angle is small, direct and honest.
 
@@ -111,7 +111,7 @@ Engagement model (FR-13):
 
 ### 6.7 Contact
 - Form fields: name, email, project type (services + Other), message, and an optional PRD/SRS upload (one PDF or Word file, up to 4 MB, checked on the server and sent as an email attachment; never stored). No budget field (founder, Nov 26, 2026).
-- WhatsApp link and tap-to-call for +92 314 6397321, info@codtk.com, LinkedIn/Instagram/Facebook/WhatsApp icons, a Google Calendar booking link (30-minute Google Meet call, Mon–Sat; the page shows times in the visitor's own time zone), "Remote team, serving clients worldwide", reply promise, Privacy/Terms links.
+- WhatsApp link and tap-to-call for +92 314 6397321, info@codtk.com, LinkedIn/Instagram/Facebook/WhatsApp icons, a Google Calendar booking link (30-minute Google Meet call; the page shows times in the visitor's own time zone), "Remote team, serving clients worldwide", reply promise, Privacy/Terms links.
 
 ### 6.8 Privacy Policy and Terms of Use
 Claude drafts both from a template for founder review. They cover Pakistani law and international clients (GDPR). The Privacy Policy must name every processor of visitor data: Resend (email), Google Sheets (lead storage), Slack (notifications, if enabled), Cloudflare Turnstile (spam check), Vercel Analytics and Speed Insights (cookieless), Google Calendar (consultation booking).
@@ -127,7 +127,7 @@ Branded page with a short message and "Get a Quote" and "Go home" CTAs.
 1. Visitor submits the form. Cloudflare Turnstile token is verified server-side.
 2. Zod validates and sanitises input; honeypot and time-trap stay.
 3. Resend sends the lead to contact@codtk.com from an @codtk.com sender.
-4. Resend sends the visitor an auto-reply ("we got your message; we reply within 24 hours, Mon–Sat").
+4. Resend sends the visitor an auto-reply ("we got your message; we reply within 24 hours, any day").
 5. The lead is appended to a Google Sheet (name, email, type, message, timestamp).
 6. Optional: a Slack message to a CodTK channel for each new lead (**assumed** meaning of "Slack"; Could priority).
 

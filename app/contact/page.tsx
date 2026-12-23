@@ -18,13 +18,13 @@ import {
   WHATSAPP_NUMBER_E164,
 } from "@/lib/contact";
 
-export const metadata: Metadata = pageMetadata("/contact", "Contact CodTK | Get a Fixed Quote", "Request a fixed quote from CodTK. Tell us about your project by form, WhatsApp or email; we reply within 24 hours, Monday to Saturday.");
+export const metadata: Metadata = pageMetadata("/contact", "Contact CodTK | Get a Fixed Quote", "Request a fixed quote from CodTK. Tell us about your project by form, WhatsApp or email; we reply within 24 hours, any day.");
 
 // What working with CodTK looks like, wherever the client is. Every point restates a fact already on
 // the site (prd.md §3, §6.6), so nothing here is new or unconfirmed. No location is named (founder,
 // 2026-12-23).
 const TERMS: [string, string][] = [
-  ["Replies", "within 24 hours, Monday to Saturday."],
+  ["Replies", "within 24 hours, any day."],
   ["WhatsApp and calls", `on ${WHATSAPP_NUMBER_DISPLAY}.`],
   ["Pay in stages,", "such as 30% / 40% / 30%, as set out in the contract."],
   ["Quotes in your currency", "on request. Mention it in your message."],
@@ -110,7 +110,7 @@ export default function ContactPage() {
                   </>
                 }
               >
-                <p className="cf-way__v">Within 24 hours, Monday to Saturday</p>
+                <p className="cf-way__v">Within 24 hours, any day</p>
               </Way>
             </ul>
             <SocialIcons className="cf-social" />
@@ -202,7 +202,7 @@ export default function ContactPage() {
                   Book a free 30-min call
                 </Btn>
               </div>
-              <p className="ctk-hint cf-call__when">Free 30-minute video call, Monday to Saturday. The booking page shows times in your own time zone.</p>
+              <p className="ctk-hint cf-call__when">Free 30-minute video call. The booking page shows times in your own time zone.</p>
             </div>
           </div>
         </div>

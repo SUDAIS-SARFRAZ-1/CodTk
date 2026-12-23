@@ -128,7 +128,7 @@ export function ContactForm() {
             </svg>
             <h3 className="ctk-panel__h">Message received.</h3>
             <p className="ctk-p" style={{ marginTop: 12 }}>
-              Thank you. We will reply within 24 hours, Monday to Saturday.
+              Thank you. We will reply within 24 hours, any day.
             </p>
           </div>
         )}

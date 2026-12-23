@@ -19,7 +19,7 @@ export function GET() {
     "",
     `- Team: ${REACH}.`,
     "- Founded: 2026.",
-    `- Contact: ${BUSINESS_EMAIL} · WhatsApp/phone ${WHATSAPP_NUMBER_DISPLAY} (${WHATSAPP_LINK}). Replies within 24 hours, Monday to Saturday.`,
+    `- Contact: ${BUSINESS_EMAIL} · WhatsApp/phone ${WHATSAPP_NUMBER_DISPLAY} (${WHATSAPP_LINK}). Replies within 24 hours, any day.`,
     "- Working terms: fixed quotes after discovery, milestone payments, contract and NDA before work begins, the client owns the source code and IP after payment, one month of free bug fixes after launch.",
     "",
     "## Services",
