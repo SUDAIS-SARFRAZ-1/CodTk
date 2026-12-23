@@ -616,6 +616,7 @@ textarea.ctk-input{height:auto;min-height:150px;padding:14px 16px;resize:vertica
 .ctk-faq details{border-bottom:1px solid var(--line-200)}
 .ctk-faq summary{display:flex;justify-content:space-between;align-items:center;gap:var(--space-6);padding-block:var(--card-pad);cursor:pointer;list-style:none;font-size:clamp(16px,1.5cqi,20px);font-weight:500;letter-spacing:-.015em;color:var(--ink-100)}
 .ctk-faq summary::-webkit-details-marker{display:none}
+.ctk-faq__q{font:inherit;letter-spacing:inherit;color:inherit}
 .ctk-faq summary i{position:relative;flex:none;width:36px;height:36px;border:1px solid var(--line-200);border-radius:50%;transition:transform var(--d-base) var(--eo),background-color var(--d-fast),border-color var(--d-fast)}
 .ctk-faq summary i::before,.ctk-faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;margin:-.75px 0 0 -6px;background:var(--ink-100)}
 .ctk-faq summary i::after{transform:rotate(90deg);transition:transform var(--d-base) var(--eo)}
@@ -931,7 +932,8 @@ a.cf-way__v:hover{color:var(--blue-400)}
 .cf-list{display:grid}
 .cf-list li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--line-100);font-size:var(--sv-body);line-height:1.55;color:var(--ink-200)}
 .cf-list li::before{content:"";grid-row:span 2;width:22px;height:22px;margin-top:1px;border-radius:50%;background:rgba(10,143,60,.12) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m5 10.5 3.2 3.2L15 7' fill='none' stroke='%230a8f3c' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}
-.cf-list b{font-weight:600;color:var(--ink-100)}
+.cf-list b,.cf-list__h{font-weight:600;color:var(--ink-100)}
+.cf-list__h{font-size:inherit;line-height:inherit;letter-spacing:inherit;font-family:inherit;text-wrap:wrap}
 .cf-card--intl .cf-list li::before{background:color-mix(in srgb,var(--cyan-400) 14%,transparent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m5 10.5 3.2 3.2L15 7' fill='none' stroke='%233ccbff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}
 .cf-clocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:auto}
 .cf-clock{font-variant-numeric:tabular-nums;padding:14px;border-radius:var(--radius-md);border:1px solid var(--line-200);background:var(--bg-200)}

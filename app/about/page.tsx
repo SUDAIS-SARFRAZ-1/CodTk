@@ -7,6 +7,7 @@ import { CtaBanner } from "@/components/codtk/CtaBanner";
 import { StudioCard } from "@/components/about/StudioCard";
 import { TeamDiagram } from "@/components/about/TeamDiagram";
 import { TECH_STACK } from "@/lib/tech-stack";
+import { FOUNDER } from "@/lib/contact";
 
 export const metadata: Metadata = pageMetadata("/about", "About CodTK | Software & Digital Growth Partner", "CodTK is a software and digital growth company founded in 2026: a remote team of engineers serving startups and businesses worldwide.");
 
@@ -199,14 +200,14 @@ export default function AboutPage() {
           </TeamDiagram>
           <div className="ab-founder">
             <span className="ab-founder__mark" aria-hidden="true">
-              SS
+              {FOUNDER.initials}
             </span>
             <p>
-              Founded by <b>Sudais Sarfraz</b>, Software Engineering, UCP (2026).
+              Founded by <b>{FOUNDER.name}</b>, {FOUNDER.credential}.
             </p>
             <div className="ab-founder__links">
-              <ArrowLink href="https://sudaissarfraz.vercel.app/">Portfolio</ArrowLink>
-              <ArrowLink href="https://github.com/SUDAIS-SARFRAZ-1">GitHub</ArrowLink>
+              <ArrowLink href={FOUNDER.portfolio}>Portfolio</ArrowLink>
+              <ArrowLink href={FOUNDER.github}>GitHub</ArrowLink>
             </div>
           </div>
         </div>

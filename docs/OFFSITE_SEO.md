@@ -5,7 +5,7 @@ Work that happens outside the codebase. In priority order; each item lists what 
 **Copy-paste facts**
 - Name: **CodTK**
 - One-liner: CodTK is a software and digital growth company working with startups and businesses worldwide.
-- Area: Lahore, Pakistan · Remote team, serving clients worldwide (no street address)
+- Area: Remote team, serving clients worldwide. Public profiles name no city or country (founder, 2026-12-23).
 - Phone / WhatsApp: +92 314 6397321 · Email: info@codtk.com · Website: https://codtk.com
 - Founded: 2026 · Category: Software company / Software development / Internet marketing service
 
@@ -16,11 +16,11 @@ Work that happens outside the codebase. In priority order; each item lists what 
 3. **Bing Webmaster Tools** — "Import from Google Search Console". Bing feeds Copilot and several AI assistants. *Done when:* sitemap processed.
 4. **Google Business Profile** as a **service-area business** — category "Software company" (secondary: "Website designer", "Internet marketing service"); service area: Lahore + "Pakistan"; **hide the address** (no public street address); phone, website, hours Mon–Sat; add the 12 services; logo and a cover image; the one-liner as the description. Verify by the method Google offers. *Done when:* profile verified and live.
 5. **Bing Places** — import from Google Business Profile once it is verified.
-6. **Social profiles** — make LinkedIn, Facebook and Instagram match the facts above word for word (name, one-liner, website `https://codtk.com`, phone, email, "Lahore, Pakistan"). The site's Organization schema already lists all three in `sameAs`. *Done when:* all three show identical details.
+6. **Social profiles** — make LinkedIn, Facebook and Instagram match the facts above word for word (name, one-liner, website `https://codtk.com`, phone, email, "Remote team, serving clients worldwide"). The site's Organization schema already lists all three in `sameAs`. *Done when:* all three show identical details.
 
 ## Priority 2 — this month
 
-7. **Directory listings with consistent NAP** — Clutch, GoodFirms, DesignRush, and Pakistani listings (e.g. P@SHA member directory once eligible, local business directories). Same name, one-liner, phone, email, website, "Lahore, Pakistan". Don't pay for "top agency" badges; only use free or genuine paid profiles. *Done when:* a spreadsheet lists each profile URL and the date it was checked.
+7. **Directory listings with consistent NAP** — Clutch, GoodFirms, DesignRush, and Pakistani listings (e.g. P@SHA member directory once eligible, local business directories). Same name, one-liner, phone, email, website, "Remote team, serving clients worldwide". Don't pay for "top agency" badges; only use free or genuine paid profiles. *Done when:* a spreadsheet lists each profile URL and the date it was checked.
 8. **Genuine client reviews (with permission)** — after each delivered project, ask the client for a Google review and, where they agree, a Clutch/GoodFirms review. Never write, buy or incentivise reviews (it breaks Google's and Clutch's policies, and `rules.md` §1). Show reviews on the site only when they are real and permitted.
 9. **Founder authority (E-E-A-T)** — complete the founder's LinkedIn (role at CodTK, education, the MindMesh project link) and add the LinkedIn URL to the About page (send it to Claude; `prd.md` FR-12). If teammates agree to be named, send name, role, short bio, photo and LinkedIn for a "Who builds your product" block.
 
