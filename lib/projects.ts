@@ -30,7 +30,7 @@ const ALL_PROJECTS: Project[] = [
     subtitle: "An AI assistant for project teams",
     label: "Founder's capstone project",
     labelNote:
-      "Built by our founder as a BSSE capstone at the University of Central Punjab — led backend development and AI integration.",
+      "Built by our founder as a software engineering capstone project — led backend development and AI integration.",
     role: "Backend and AI integration",
     summary:
       "Teams add their meeting recordings and notes, and the AI turns them into task lists, plans and progress updates.",

@@ -35,7 +35,7 @@ export function ProcessTunnel() {
                 </div>
                 <div className="gate__side">
                   <div>
-                    <h3 className="gate__h">What you receive</h3>
+                    <h3 className="gate__h">What you get</h3>
                     <ul className="gate__gets">
                       {s.gets.map((g) => (
                         <li key={g}>

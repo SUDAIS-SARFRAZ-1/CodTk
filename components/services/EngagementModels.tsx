@@ -14,7 +14,7 @@ export function EngagementModels() {
           titleClassName="sv-h2"
           title={
             <>
-              Choose how we work together.
+              Choose how you work with us.
             </>
           }
         />

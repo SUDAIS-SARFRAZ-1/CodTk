@@ -4,7 +4,7 @@ Work that happens outside the codebase. In priority order; each item lists what 
 
 **Copy-paste facts**
 - Name: **CodTK**
-- One-liner: CodTK is a software and digital growth company based in Lahore, Pakistan, working with startups and businesses worldwide.
+- One-liner: CodTK is a software and digital growth company working with startups and businesses worldwide.
 - Area: Lahore, Pakistan · Remote team, serving clients worldwide (no street address)
 - Phone / WhatsApp: +92 314 6397321 · Email: info@codtk.com · Website: https://codtk.com
 - Founded: 2026 · Category: Software company / Software development / Internet marketing service

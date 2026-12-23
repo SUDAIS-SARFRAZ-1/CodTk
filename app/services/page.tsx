@@ -21,7 +21,7 @@ const GROUP_ICON: Record<(typeof SERVICE_GROUPS)[number], ServiceTone> = { Build
 export const metadata: Metadata = pageMetadata(
   "/services",
   "Software Development Services | CodTK",
-  "Software development and digital growth from CodTK in Lahore: web, mobile, SaaS, custom ERP, APIs, WordPress, SEO, ads, AI automation and cloud.",
+  "Software development and digital growth from CodTK: web, mobile, SaaS, custom ERP, APIs, WordPress, SEO, ads, AI automation and cloud.",
 );
 
 // Services page (founder's Services brief, 2026-10-22; shortened 2026-11-27): hero, the three
@@ -36,13 +36,13 @@ export default function ServicesPage() {
         path="/services"
         titleClassName="sv-h1"
         title={
-          <>Everything you need, from idea to launch.</>
+          <>From idea to launch, and everything after.</>
         }
-        intro="Twelve services in three groups. Start with one or combine several. We agree the price and timeline with you before any work starts."
+        intro="Design, engineering and growth under one roof: one team, one contract, one fixed price. Start with one service or combine several. We agree the price and timeline with you before any work starts."
         actions={
           <>
             <Btn href={BOOKING_URL} external>
-              Book a free consultation
+              Book a free 30-min call
             </Btn>
             <a className="ctk-link" href="#services">
               Browse the services
@@ -77,14 +77,14 @@ export default function ServicesPage() {
           <div className="sv-other">
             <div>
               <h2 className="sv-h3">
-                Not on the list? Tell us.
+                Don&apos;t see it? We&apos;ll build it.
               </h2>
               <p className="sv-body">
                 We take on any kind of software development. Describe what you need and we will tell you how we would
                 build it.
               </p>
             </div>
-            <Btn href={quoteHref(OTHER)}>Get a Quote</Btn>
+            <Btn href={quoteHref(OTHER)}>Get a fixed quote</Btn>
           </div>
         </div>
       </section>

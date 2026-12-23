@@ -17,22 +17,21 @@ export function Hero() {
       <div className="ctk-dive__shade" aria-hidden="true" />
 
       <div className="ctk-wrap ctk-dive__hero" data-theme="dark">
-        <RubberHeading id="hero-t" text="Software that grows your business" />
+        <RubberHeading id="hero-t" text="Software that pays for itself" />
         <div className="ctk-dive__foot">
           <div>
             <p className="ctk-lead">
-              We&apos;re a software development company in Lahore that designs and builds websites, apps and custom
-              systems for startups and growing businesses. Bring us
-              an idea and we&apos;ll turn it into a working first version, or improve the systems you already run.
+              Websites, apps and business systems that win customers and cut costs. Bring us an idea and we&apos;ll
+              turn it into a working first version, or improve the systems you already run.
             </p>
-            <p className="ctk-avail">Fixed-price quotes, clear weekly updates and support after launch.</p>
+            <p className="ctk-avail">Fixed price, weekly demos, and you own everything we build.</p>
           </div>
           <div className="ctk-actions">
             <Btn href={BOOKING_URL} external>
-              Book a free consultation
+              Book a free 30-min call
             </Btn>
-            <Btn href="/services" variant="secondary">
-              See our services
+            <Btn href="/contact" variant="secondary">
+              Get a fixed quote
             </Btn>
           </div>
         </div>

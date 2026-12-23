@@ -2,9 +2,8 @@
 
 import { useEffect, useRef } from "react";
 
-// Lahore first, then the client time zones it overlaps with.
-const ZONES = [
-  { city: "Lahore", zone: "Asia/Karachi", label: "PKT", home: true },
+// Client time zones we work with (the team's own location is not shown: founder, 2026-12-23).
+const ZONES: { city: string; zone: string; label: string; home?: boolean }[] = [
   { city: "Dubai", zone: "Asia/Dubai", label: "GST" },
   { city: "London", zone: "Europe/London", label: "UK" },
   { city: "New York", zone: "America/New_York", label: "US East" },
@@ -28,7 +27,7 @@ export function WorldClocks() {
   }, []);
 
   return (
-    <div className="cf-clocks" ref={root} aria-label="Current time in Lahore, Dubai, London and New York">
+    <div className="cf-clocks" ref={root} aria-label="Current time in Dubai, London and New York">
       {ZONES.map((z) => (
         <div key={z.city} className={`cf-clock${z.home ? " home" : ""}`}>
           <p>{z.city}</p>

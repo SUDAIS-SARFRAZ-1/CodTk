@@ -116,7 +116,7 @@ export function ContactForm() {
 
   return (
     <div className={`ctk-panel ctk-glow${isSuccess ? " is-sent" : ""}`}>
-      <h2 className="ctk-panel__h">Get a quote</h2>
+      <h2 className="ctk-panel__h">Get your fixed quote</h2>
 
       {/* Always mounted, so the success message is announced when it appears (rules.md §34). */}
       <div aria-live="polite">
@@ -273,7 +273,7 @@ export function ContactForm() {
             <Link href="/terms">Terms of Use</Link>.
           </p>
           <button className="ctk-btn ctk-btn--primary" type="submit" disabled={isPending}>
-            {isPending ? "Sending…" : "Send Message"}
+            {isPending ? "Sending…" : "Get my fixed quote"}
             {isPending && <i className="ctk-spin" aria-hidden="true" />}
           </button>
         </div>

@@ -109,7 +109,7 @@ export default async function PortfolioDetailPage({ params }: PortfolioDetailPag
           </div>
 
           <div className="ctk-block" style={{ marginTop: 72 }}>
-            <h2 className="ctk-label">01 — the challenge</h2>
+            <h2 className="ctk-label">01 · The problem</h2>
             <div className="ctk-prose">
               <p className="ctk-statement" style={{ marginTop: 0 }}>
                 {project.problem}
@@ -118,7 +118,7 @@ export default async function PortfolioDetailPage({ params }: PortfolioDetailPag
           </div>
 
           <div className="ctk-block">
-            <h2 className="ctk-label">02 — the solution</h2>
+            <h2 className="ctk-label">02 · What we built</h2>
             <div className="ctk-prose">
               <p className="ctk-lead" style={{ maxWidth: "none" }}>
                 {project.solution}
@@ -135,7 +135,7 @@ export default async function PortfolioDetailPage({ params }: PortfolioDetailPag
           </div>
 
           <div className="ctk-block">
-            <h2 className="ctk-label">03 — stack</h2>
+            <h2 className="ctk-label">03 · Under the hood</h2>
             <div>
               <TechReveal label="See the technologies">
                 <Chips items={project.tech} />
@@ -145,7 +145,7 @@ export default async function PortfolioDetailPage({ params }: PortfolioDetailPag
 
           {project.images.length > 1 && (
             <div className="ctk-block">
-              <h2 className="ctk-label">04 — screens</h2>
+              <h2 className="ctk-label">04 · Inside the product</h2>
               <div>
                 <CaseGallery images={project.images} />
               </div>
@@ -153,7 +153,7 @@ export default async function PortfolioDetailPage({ params }: PortfolioDetailPag
           )}
 
           <div className="ctk-block">
-            <h2 className="ctk-label">{project.images.length > 1 ? "05" : "04"} — the result</h2>
+            <h2 className="ctk-label">{project.images.length > 1 ? "05" : "04"} · The outcome</h2>
             <div className="ctk-prose">
               <p className="ctk-lead" style={{ maxWidth: "none" }}>
                 {project.outcome}

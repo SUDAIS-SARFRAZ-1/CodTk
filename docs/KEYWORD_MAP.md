@@ -8,7 +8,7 @@ Where titles and descriptions live: `lib/seo.ts#pageMetadata` callers in each `a
 
 | Page | Primary keyword | Intent | Title (chars) | H1 |
 |---|---|---|---|---|
-| `/` | software development company Lahore | Commercial, local | Software Development Company in Lahore \| CodTK (46) | Software that grows your business. (keyword in the hero's first sentence) |
+| `/` | software development company | Commercial | Custom Software Development Company \| CodTK (43) | Software that pays for itself. (keyword in the title and description; no location since 2026-12-23) |
 | `/services` | software development services (pillar) | Commercial | Software Development Services \| CodTK (37) | Engineering capability, end to end. |
 | `/about` | CodTK, software house Lahore | Navigational / trust | About CodTK \| Software & Digital Growth Partner (47) | A focused team, engineering with discipline. |
 | `/process` | software development process | Informational / trust | Our Software Development Process \| CodTK (40) | A delivery process built for predictable outcomes. |
@@ -24,7 +24,7 @@ Home's H1 stays the brand line; the keyword is in the title, description and the
 
 | URL | Primary keyword | Intent | Title (chars) |
 |---|---|---|---|
-| `/services/web-development` | custom web development | Commercial | Custom Web Development in Lahore \| CodTK (40) |
+| `/services/web-development` | custom web development | Commercial | Custom Web Development Company \| CodTK (38) |
 | `/services/mobile-app-development` | mobile app development company | Commercial | Mobile App Development Company \| CodTK (38) |
 | `/services/saas-development` | SaaS development company | Commercial | SaaS Development Company \| CodTK (32) |
 | `/services/custom-erp-development` | custom ERP development | Commercial | Custom ERP Development \| CodTK (30) |
@@ -42,7 +42,7 @@ Every service page: H1 = the keyword in plain words (`h1` in `lib/service-seo.ts
 ## Cannibalisation guard
 
 - "custom software development company" → `/services` only (pillar). Service pages target their own service term.
-- "software development company Lahore" → Home only; `/services/web-development` targets "custom web development".
+- "software development company" → Home only; `/services/web-development` targets "custom web development".
 - "SEO services" → `/services/seo` only. Don't reuse it in another page's title.
 - New articles (future blog, out of scope in v2) must target informational queries not listed above.
 

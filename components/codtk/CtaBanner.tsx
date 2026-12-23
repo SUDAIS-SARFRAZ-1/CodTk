@@ -1,6 +1,6 @@
 import { Btn } from "@/components/codtk/primitives";
 import { DiveStage } from "@/components/codtk/DiveStage";
-import { WHATSAPP_LINK } from "@/lib/contact";
+import { BOOKING_URL } from "@/lib/contact";
 
 // Closing call to action above the footer: a black card with an example of a first enquiry and
 // CodTK's reply beside it (static). The example makes
@@ -31,19 +31,19 @@ function Card() {
             <h2
               id="cta-t"
             >
-              <>Let’s build what’s next.</>
+              <>Your next product starts here.</>
             </h2>
           </div>
           <p className="ctk-lead">
-            Tell us what you’re building. We’ll come back with questions, an
-            approach and a quote.
+            Tell us the goal. We’ll come back with questions, a plan and a
+            fixed quote.
           </p>
           <div className="ctk-actions">
             <Btn href="/contact">
-              Start a Project
+              Get a fixed quote
             </Btn>
-            <Btn href={WHATSAPP_LINK} variant="secondary" external>
-              WhatsApp Us
+            <Btn href={BOOKING_URL} variant="secondary" external>
+              Book a free 30-min call
             </Btn>
           </div>
         </div>

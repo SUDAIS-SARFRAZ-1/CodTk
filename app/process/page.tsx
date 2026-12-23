@@ -11,20 +11,20 @@ export const metadata: Metadata = pageMetadata("/process", "Our Software Develop
 // prd.md §6.6 / FR-13. `icon` is a 24×24 line icon, `tone` one of the sv-tone colours.
 const TERMS: { title: string; text: string; tone: string; icon: ReactNode }[] = [
   {
-    title: "Contract and privacy",
+    title: "Contract and NDA",
     text: "We both sign a contract and a privacy agreement (NDA) before every project starts.",
     tone: "web",
     icon: <path d="M6 3h9l3 3v15H6zM9 11h6M9 15h6" />,
   },
   {
-    title: "Pay in stages",
+    title: "Milestone payments",
     text: "Fixed-price projects are paid in stages, for example 30% / 40% / 30%, as set out in the contract. Ongoing support is a monthly fee.",
     tone: "mobile",
     icon: <path d="M3 18h5v-4h5v-4h5V6h3" />,
   },
   {
-    title: "Payment methods",
-    text: "JazzCash, Easypaisa or Payoneer.",
+    title: "How you pay",
+    text: "Payoneer or local payment options.",
     tone: "saas",
     icon: (
       <>
@@ -34,7 +34,7 @@ const TERMS: { title: string; text: string; tone: string; icon: ReactNode }[] = 
     ),
   },
   {
-    title: "You own it",
+    title: "100% yours",
     text: "Once the project is paid in full, everything we built is yours.",
     tone: "ai",
     icon: (
@@ -56,13 +56,13 @@ export default function ProcessPage() {
         path="/process"
         titleClassName="sv-h1"
         title={
-          <>Five clear steps, with no surprises.</>
+          <>Five steps. Zero surprises.</>
         }
-        intro="From our first chat to launch and beyond. You see and approve each step before we move on."
+        intro="From the first call to launch, and long after it. You see and approve each step before we move on."
         actions={
           <>
             <Btn href="/contact">
-              Start a Project
+              Get a fixed quote
             </Btn>
             <a className="ctk-link" href="#stages">
               See the five stages
@@ -91,7 +91,7 @@ export default function ProcessPage() {
             titleClassName="sv-h2"
             title={
               <>
-                Clear terms before we start.
+                Clear terms, signed before day one.
               </>
             }
           />

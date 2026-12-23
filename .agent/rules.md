@@ -52,7 +52,7 @@ Hard constraints. These override convenience, speed of writing code, or a "simpl
 29. Semantic HTML structure with a correct heading hierarchy (one `<h1>` per page) — per NFR 8.4.
 30. `sitemap.xml` and `robots.txt` are kept current as pages are added or removed (FR-6).
 31. Open Graph tags are set on every page so links shared on social/WhatsApp render properly (FR-6).
-32. Target keywords from `prd.md` §8.4 ("software house Lahore," "custom software development Pakistan," "MERN stack development agency") inform page copy and headings naturally — never keyword-stuffed.
+32. Target keywords from `prd.md` §8.4 ("software development company," "custom software development," "MERN stack development agency") inform page copy and headings naturally — never keyword-stuffed. No page copy, title or description names a location (founder, 2026-12-23); only the Privacy Policy and Terms keep the legal jurisdiction.
 
 ## Accessibility
 33. Target WCAG 2.1 AA: sufficient color contrast, full keyboard navigability, visible focus states, descriptive alt text on every image and logo (`prd.md` NFR 8.6).

@@ -4,7 +4,6 @@ import { FooterSpotlight } from "@/components/codtk/FooterSpotlight";
 import { SocialIcons } from "@/components/codtk/SocialIcons";
 import {
   BUSINESS_EMAIL,
-  LOCATION,
   ONE_LINER,
   REACH,
   WHATSAPP_NUMBER_DISPLAY,
@@ -76,8 +75,6 @@ export function Footer() {
             <div>
               <Col title="Contact" items={contact} />
               <p className="ctk-foot__where">
-                {LOCATION}, PKT (UTC+5)
-                <br />
                 {REACH}
               </p>
             </div>
@@ -85,7 +82,7 @@ export function Footer() {
         </div>
         <div className="ctk-foot__legal">
           <p>
-            © {new Date().getFullYear()} CodTK, Lahore, Pakistan.
+            © {new Date().getFullYear()} CodTK. All rights reserved.
           </p>
           <nav aria-label="Legal">
             <Link href="/privacy">Privacy Policy</Link>

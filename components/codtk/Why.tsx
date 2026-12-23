@@ -19,10 +19,10 @@ export function Why() {
       <div className="ctk-wrap">
         <div className="ctk-head ctk-head--split">
           <h2 id="why-t" className="ctk-h2">
-            The care of a big company, at the speed of a small team.
+            Agency quality. Startup speed.
           </h2>
           <p className="ctk-p ctk-hide-phone">
-            How we compare with hiring a freelancer or a big agency.
+            Why founders choose us over freelancers and big agencies.
           </p>
         </div>
 

@@ -13,12 +13,14 @@ export const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER_E164}`;
 export const BOOKING_URL =
   "https://calendar.google.com/calendar/appointments/schedules/AcZssZ0w9YR3PwNBTcY2NJRd2-Y7-pHjOfKtKNBdwCPBMdrVCUyIwr9LB3xcVe3rX81CqXTq9onuKg_f";
 
+// The legal location. Only the Privacy Policy names it; the rest of the site names no location
+// (founder, 2026-12-23).
 export const LOCATION = "Lahore, Pakistan";
 export const REACH = "Remote team, serving clients worldwide";
 
 export const SIGN_OFF = "Code. Design. Deliver.";
 export const ONE_LINER =
-  "CodTK is a software and digital growth company based in Lahore, Pakistan, working with startups and businesses worldwide.";
+  "CodTK is a software and digital growth company working with startups and businesses worldwide.";
 
 // Official profiles (founder's brief, 2026-11-19). An empty url hides that icon, so no dead social
 // link ever ships (rules.md §1, prd.md FR-7). `icon` is the file name in public/social/; `color` is

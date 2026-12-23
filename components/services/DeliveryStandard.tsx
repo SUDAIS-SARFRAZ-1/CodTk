@@ -33,12 +33,12 @@ export function DeliveryStandard() {
         />
         <div className="sv-std">
           <div className="sv-panel">
-            <h3 className="sv-sub">Google speed and quality scores we aim for</h3>
+            <h3 className="sv-sub">The standard we launch at</h3>
             <ScoreRings targets={LIGHTHOUSE_TARGETS} />
             <p className="ctk-meta">Measured on phones, for every launch.</p>
           </div>
           <div className="sv-panel">
-            <h3 className="sv-sub">Every build ships with</h3>
+            <h3 className="sv-sub">Included in every build</h3>
             <ul className="sv-checks">
               {BUILD_CHECKLIST.map((c) => (
                 <li key={c.label}>

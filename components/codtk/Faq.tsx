@@ -71,7 +71,7 @@ export function Faq({ items = HOME_FAQS }: { items?: FaqItem[] }) {
         <div className="ctk-g">
           <div className="l-4">
             <h2 id="faq-t" className="ctk-h2" style={{ marginTop: 24 }}>
-              Answers before you ask.
+              Straight answers.
             </h2>
             <p className="ctk-p" style={{ marginTop: 20 }}>
               Anything else, write to us at{" "}

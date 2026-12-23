@@ -1,4 +1,4 @@
-import { BUSINESS_EMAIL, LOCATION, ONE_LINER, REACH, SOCIAL_LINKS, WHATSAPP_LINK, WHATSAPP_NUMBER_DISPLAY } from "@/lib/contact";
+import { BUSINESS_EMAIL, ONE_LINER, REACH, SOCIAL_LINKS, WHATSAPP_LINK, WHATSAPP_NUMBER_DISPLAY } from "@/lib/contact";
 import { PROCESS_STEPS } from "@/lib/process";
 import { PROJECTS } from "@/lib/projects";
 import { SITE_URL } from "@/lib/seo";
@@ -17,7 +17,7 @@ export function GET() {
     "",
     `> ${ONE_LINER} Building Next Generation Software: web, mobile, ERP, AI, cloud & digital growth.`,
     "",
-    `- Location: ${LOCATION} · ${REACH}. Time zone PKT (UTC+5).`,
+    `- Team: ${REACH}.`,
     "- Founded: 2026.",
     `- Contact: ${BUSINESS_EMAIL} · WhatsApp/phone ${WHATSAPP_NUMBER_DISPLAY} (${WHATSAPP_LINK}). Replies within 24 hours, Monday to Saturday.`,
     "- Working terms: fixed quotes after discovery, milestone payments, contract and NDA before work begins, the client owns the source code and IP after payment, one month of free bug fixes after launch.",
