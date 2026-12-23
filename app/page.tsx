@@ -13,11 +13,11 @@ import { CaseShowcase } from "@/components/codtk/CaseShowcase";
 import { Faq } from "@/components/codtk/Faq";
 import { CtaBanner } from "@/components/codtk/CtaBanner";
 
-// Main keyword "software development company Lahore" (SEO pass, 2026-11-27); the visible H1 stays the
-// brand line, so the keyword sits in the title, description and the hero's first sentence.
-const HOME_TITLE = "Software Development Company in Lahore | CodTK";
+// Main keyword "software development company" (SEO pass 2026-11-27; location dropped by the founder,
+// 2026-12-23): it sits in the title and description, while the visible H1 stays the brand line.
+const HOME_TITLE = "Custom Software Development Company | CodTK";
 const HOME_DESCRIPTION =
-  "Software development company in Lahore building websites, apps and custom systems that bring in clients and cut busywork. Book a free consultation.";
+  "Software development company building websites, apps and custom systems that bring in clients and cut busywork. Book a free consultation.";
 
 export const metadata: Metadata = {
   title: { absolute: HOME_TITLE },
@@ -46,7 +46,6 @@ const homeSchema = {
       email: BUSINESS_EMAIL,
       telephone: TELEPHONE,
       foundingDate: "2026",
-      address: { "@type": "PostalAddress", addressLocality: "Lahore", addressCountry: "PK" },
       areaServed: "Worldwide",
       sameAs: SOCIAL_LINKS.filter((s) => s.url).map((s) => s.url),
       contactPoint: {

@@ -14,7 +14,7 @@ export default function TechStackPage() {
         crumb="Tech Stack"
         path="/tech-stack"
         titleClassName="sv-h1"
-        title="The tools we use."
+        title="The stack behind every build."
         intro="The same technologies our team used to build this website, grouped by what they do."
       />
       <section className="ctk-sec sv-sec" data-section="stack" aria-label="Technologies by group">

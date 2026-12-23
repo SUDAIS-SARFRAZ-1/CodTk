@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "CodTK — Building Next Generation Software",
     short_name: "CodTK",
-    description: "Software and digital growth company in Lahore, Pakistan.",
+    description: "Software and digital growth company working with businesses worldwide.",
     start_url: "/",
     display: "browser",
     background_color: "#ffffff",

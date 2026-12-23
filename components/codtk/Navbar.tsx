@@ -54,7 +54,7 @@ export function Navbar() {
             ))}
           </nav>
           <Btn href="/contact" size="sm" className="ctk-nav__cta">
-            Get a Quote
+            Get a fixed quote
           </Btn>
         </div>
       </div>

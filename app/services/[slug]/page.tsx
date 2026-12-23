@@ -76,7 +76,7 @@ export default async function ServicePage({ params }: Props) {
         intro={s.description}
         actions={
           <>
-            <Btn href={quoteHref(s.title)}>Discuss This Service</Btn>
+            <Btn href={quoteHref(s.title)}>Get a fixed quote</Btn>
             <ArrowLink href="/services">All services</ArrowLink>
           </>
         }
@@ -85,13 +85,13 @@ export default async function ServicePage({ params }: Props) {
       {/* One line of copy: no bottom padding, so it reads as the lead-in to "What's included". */}
       <section className="ctk-sec sv-sec" data-section="who it's for" aria-labelledby="for-h" style={{ paddingBottom: 0 }}>
         <div className="ctk-wrap">
-          <SectionHead id="for-h" titleClassName="sv-h2" title={`${s.title}: who it's for`} intro={seo.audience} />
+          <SectionHead id="for-h" titleClassName="sv-h2" title="Built for" intro={seo.audience} />
         </div>
       </section>
 
       <section className="ctk-sec sv-sec" data-section="what's included" aria-labelledby="inc-h">
         <div className="ctk-wrap">
-          <SectionHead id="inc-h" titleClassName="sv-h2" title={`What's included in ${s.title}`} />
+          <SectionHead id="inc-h" titleClassName="sv-h2" title="What you get" />
           <ul className="ctk-ticks ctk-ticks--2 sv-ticks">
             {s.deliverables.map((d) => (
               <li key={d} >
@@ -113,7 +113,7 @@ export default async function ServicePage({ params }: Props) {
 
       <section className="ctk-sec sv-sec cf-where" data-section="how we work" aria-labelledby="how-h">
         <div className="ctk-wrap">
-          <SectionHead id="how-h" titleClassName="sv-h2" title="How we work" />
+          <SectionHead id="how-h" titleClassName="sv-h2" title="How it works" />
           <ol className="cf-list">
             {PROCESS_STEPS.map((p) => (
               <li key={p.title}>
@@ -133,7 +133,7 @@ export default async function ServicePage({ params }: Props) {
       {related.length > 0 && (
         <section className="ctk-sec sv-sec" data-section="related services" aria-labelledby="rel-h">
           <div className="ctk-wrap">
-            <SectionHead id="rel-h" titleClassName="sv-h2" title="Related services" />
+            <SectionHead id="rel-h" titleClassName="sv-h2" title="Pairs well with" />
             <ul className="ctk-svc">
               {related.map((r) => (
                 <li key={r.id}>

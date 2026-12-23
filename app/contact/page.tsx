@@ -12,27 +12,26 @@ import { SocialIcons } from "@/components/codtk/SocialIcons";
 import {
   BOOKING_URL,
   BUSINESS_EMAIL,
-  LOCATION,
   REACH,
   WHATSAPP_LINK,
   WHATSAPP_NUMBER_DISPLAY,
   WHATSAPP_NUMBER_E164,
 } from "@/lib/contact";
 
-export const metadata: Metadata = pageMetadata("/contact", "Contact CodTK | Get a Fixed Quote", "Request a fixed quote from CodTK in Lahore. Tell us about your project by form, WhatsApp or email; we reply within 24 hours, Monday to Saturday.");
+export const metadata: Metadata = pageMetadata("/contact", "Contact CodTK | Get a Fixed Quote", "Request a fixed quote from CodTK. Tell us about your project by form, WhatsApp or email; we reply within 24 hours, Monday to Saturday.");
 
-// What working with CodTK looks like from Pakistan and from abroad. Every point restates a fact
-// already on the site (prd.md §3, §6.6), so nothing here is new or unconfirmed.
-const PAKISTAN: [string, string][] = [
-  ["Lahore-based team", `working with businesses anywhere in Pakistan.`],
-  ["Pakistan time", "Monday to Saturday, with replies within 24 hours."],
-  ["WhatsApp and calls", `on a Pakistani number, ${WHATSAPP_NUMBER_DISPLAY}.`],
-  ["Pay locally", "by JazzCash or Easypaisa, in stages such as 30% / 40% / 30%."],
-  ["Quotes in PKR", "on request. Mention it in your message."],
+// What working with CodTK looks like, wherever the client is. Every point restates a fact already on
+// the site (prd.md §3, §6.6), so nothing here is new or unconfirmed. No location is named (founder,
+// 2026-12-23).
+const TERMS: [string, string][] = [
+  ["Replies", "within 24 hours, Monday to Saturday."],
+  ["WhatsApp and calls", `on ${WHATSAPP_NUMBER_DISPLAY}.`],
+  ["Pay in stages,", "such as 30% / 40% / 30%, as set out in the contract."],
+  ["Quotes in your currency", "on request. Mention it in your message."],
 ];
 const ABROAD: [string, string][] = [
   ["Calls booked", "at a time that suits your time zone."],
-  ["Working hours", "Pakistan time overlaps the Gulf workday and Europe's mornings."],
+  ["Weekly updates", "with a demo of the latest version, whatever your time zone."],
   ["International payments", "through Payoneer."],
   ["Contract and privacy agreement", "signed before any work begins."],
 ];
@@ -50,8 +49,8 @@ function Way({ tone, icon, label, children, action }: { tone: string; icon: Reac
   );
 }
 
-// Contact page: contact routes and the enquiry form, where we work (Pakistan and abroad, with live
-// clocks), and a call card.
+// Contact page: contact routes and the enquiry form, how we work with clients anywhere (with live
+// clocks for client time zones), and a call card.
 export default function ContactPage() {
   return (
     <div className="sv-page cf-page">
@@ -65,11 +64,11 @@ export default function ContactPage() {
               <span aria-current="page">Contact</span>
             </nav>
             <h1 id="cf-h1" className="sv-h1">
-              <>Let’s talk about your project.</>
+              <>Start with a conversation.</>
             </h1>
             <p className="sv-lead cf-lead">
-              Tell us what you want to build. An engineer reads every message and replies with questions, an approach
-              and a quote.
+              Tell us what you&apos;re building. An engineer reads every message and replies within 24 hours with
+              questions, an approach and a fixed quote.
             </p>
             <ul className="cf-ways">
               <Way
@@ -111,7 +110,7 @@ export default function ContactPage() {
                   </>
                 }
               >
-                <p className="cf-way__v">Within 24 hours, Monday to Saturday (PKT)</p>
+                <p className="cf-way__v">Within 24 hours, Monday to Saturday</p>
               </Way>
             </ul>
             <SocialIcons className="cf-social" />
@@ -133,32 +132,31 @@ export default function ContactPage() {
             titleClassName="sv-h2"
             title={
               <>
-                Based in Lahore. Working across Pakistan and abroad.
+                Wherever you are, we work your hours.
               </>
             }
           />
           <div className="cf-where__g">
             <article className="cf-card">
               <div className="cf-card__top">
-                <span className="cf-flag" aria-hidden="true">
-                  <i />
-                </span>
+                <IconTile className="cf-globe">
+                  <path d="M7 3.5h7l4 4V20a.5.5 0 0 1-.5.5h-10.5A.5.5 0 0 1 6.5 20V4a.5.5 0 0 1 .5-.5z" />
+                  <path d="M9.5 13l2 2 3.5-4" />
+                </IconTile>
                 <div>
-                  <p className="cf-card__k">For clients in Pakistan</p>
-                  <h3>Local team, local payments</h3>
+                  <p className="cf-card__k">Working with us</p>
+                  <h3>Clear terms, no surprises</h3>
                 </div>
               </div>
               <ul className="cf-list">
-                {PAKISTAN.map(([b, t]) => (
+                {TERMS.map(([b, t]) => (
                   <li key={b}>
                     <b>{b}</b>
                     {t}
                   </li>
                 ))}
               </ul>
-              <p className="cf-card__base">
-                Based in {LOCATION}. {REACH}.
-              </p>
+              <p className="cf-card__base">{REACH}.</p>
             </article>
             <article className="cf-card cf-card--intl" data-theme="dark">
               <div className="cf-card__top">
@@ -167,7 +165,7 @@ export default function ContactPage() {
                   <path d="M3 12h18M12 3c2.6 2.6 4 5.6 4 9s-1.4 6.4-4 9c-2.6-2.6-4-5.6-4-9s1.4-6.4 4-9z" />
                 </IconTile>
                 <div>
-                  <p className="cf-card__k">For clients abroad</p>
+                  <p className="cf-card__k">Wherever you are</p>
                   <h3>A direct line, in your time zone</h3>
                 </div>
               </div>
@@ -194,17 +192,17 @@ export default function ContactPage() {
             </IconTile>
             <div>
               <h2 id="cf-call-h" className="ctk-panel__h">
-                Prefer to talk it through?
+                Rather talk it through?
               </h2>
-              <p className="sv-body cf-call__t">Pick a time that suits your time zone.</p>
+              <p className="sv-body cf-call__t">Book a free 30-minute call at a time that suits you.</p>
             </div>
             <div>
               <div className="ctk-actions">
                 <Btn href={BOOKING_URL} external>
-                  Book a free consultation
+                  Book a free 30-min call
                 </Btn>
               </div>
-              <p className="ctk-hint cf-call__when">30-minute Google Meet call, Monday to Saturday, 9am to 5pm PKT.</p>
+              <p className="ctk-hint cf-call__when">Free 30-minute video call, Monday to Saturday. The booking page shows times in your own time zone.</p>
             </div>
           </div>
         </div>

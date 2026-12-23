@@ -14,7 +14,7 @@ export function Needs() {
     <section className="ctk-sec" data-section="needs" aria-labelledby="need-t">
       <div className="ctk-wrap">
         <h2 id="need-t" className="ctk-h2 ctk-needs__h">
-          What do you need?
+          What are you building?
         </h2>
         <ul className="ctk-needs">
           {/* Startup founders are the first audience (prd.md §2); MVPs span several services, so this goes straight to the quote form. */}

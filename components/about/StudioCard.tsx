@@ -1,12 +1,10 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { LOCATION } from "@/lib/contact";
 
 const R = 80;
 const C = 100;
 const TILT = -0.38;
-const LAHORE: [number, number] = [31.5, 74.3];
 
 // Orthographic projection of (lat, lon) for a globe turned by `rot` radians.
 function project(lat: number, lon: number, rot: number): [number, number, number] {
@@ -47,28 +45,17 @@ function globe(rot: number) {
     for (let lon = 0; lon <= 360; lon += 6) pts.push(project(lat, lon, rot));
     h += `<path d="${frontPath(pts)}"/>`;
   }
-  const [px, py, pz] = project(LAHORE[0], LAHORE[1], rot);
-  if (pz > 0) h += `<circle class="g-ring" cx="${px}" cy="${py}" r="4"/><circle class="g-pin" cx="${px}" cy="${py}" r="3.6"/>`;
   return h;
 }
 
-const BASE = (-LAHORE[1] * Math.PI) / 180 + 0.6;
+const BASE = 0.6;
 
-// Hero side card: live local time in Lahore and a slowly swaying wireframe globe pinned on Lahore.
-// The time renders after mount (it would differ between server and browser); reduced motion keeps
-// the globe still.
-export function LahoreCard() {
-  const clock = useRef<HTMLSpanElement>(null);
+// Hero side card: a slowly swaying wireframe globe and how CodTK works with clients anywhere. No
+// location is pinned or named (founder, 2026-12-23); reduced motion keeps the globe still.
+export function StudioCard() {
   const svg = useRef<SVGSVGElement>(null);
 
   useEffect(() => {
-    const fmt = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Asia/Karachi" });
-    const tickClock = () => {
-      if (clock.current) clock.current.textContent = fmt.format(new Date());
-    };
-    tickClock();
-    const timer = window.setInterval(tickClock, 15000);
-
     const draw = (rot: number) => {
       if (svg.current) svg.current.innerHTML = globe(rot);
     };
@@ -81,26 +68,23 @@ export function LahoreCard() {
       };
       raf = requestAnimationFrame(spin);
     }
-    return () => {
-      clearInterval(timer);
-      cancelAnimationFrame(raf);
-    };
+    return () => cancelAnimationFrame(raf);
   }, []);
 
   return (
-    <aside className="ab-local" data-theme="dark" aria-label="Where we are">
+    <aside className="ab-local" data-theme="dark" aria-label="Where we work">
       <div className="ab-local__globe" aria-hidden="true">
         <svg viewBox="0 0 200 200" ref={svg} />
       </div>
-      <p className="ab-local__k">Local time in Lahore</p>
+      <p className="ab-local__k">Where we work</p>
       <p className="ab-local__time">
-        <span ref={clock}>--:--</span>
-        <small>PKT (UTC+5)</small>
+        Worldwide
+        <small>Remote team</small>
       </p>
       <ul className="ab-local__facts">
         <li>
           <span className="ab-dot ab-dot--loc" />
-          {LOCATION}
+          Calls booked in your time zone
         </li>
         <li>
           <span className="ab-dot" />

@@ -25,8 +25,8 @@ const FAQS: FaqItem[] = [
     `${ONE_LINER} We build websites, apps and business software, and help businesses move online and grow: websites, mobile apps, subscription software, business management software (ERP), app backends, WordPress, Google search (SEO), online ads, taking businesses online, AI automation, hosting and technical advice.`,
   ),
   plain(
-    "Where is CodTK based, and do you work with international clients?",
-    "Lahore, Pakistan, with a remote team serving clients worldwide. Pakistan time overlaps the Gulf workday and Europe's mornings, calls are booked at a time that suits your time zone, and international payments go through Payoneer.",
+    "Do you work with international clients?",
+    "Yes. We're a remote team working with clients worldwide. Calls are booked at a time that suits your time zone, and international payments go through Payoneer.",
   ),
   home("How much does a project cost?"),
   home("How long does a project take?"),
@@ -65,13 +65,13 @@ export default function FaqPage() {
         titleClassName="sv-h1"
         title={
           <>
-            Frequently asked questions.
+            Questions, answered.
           </>
         }
         intro="Straight answers about working with CodTK, before you get in touch."
         actions={
           <>
-            <Btn href="/contact">Get a Quote</Btn>
+            <Btn href="/contact">Get a fixed quote</Btn>
             <ArrowLink href="/services">All services</ArrowLink>
           </>
         }

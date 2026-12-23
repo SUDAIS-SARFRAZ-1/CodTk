@@ -5,7 +5,7 @@ export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://codtk.com";
 // Founder's brief, 2026-11-19.
 export const SITE_TITLE = "CodTK | Building Next Generation Software";
 export const SITE_DESCRIPTION =
-  "Software and digital growth company in Lahore, Pakistan: web and mobile apps, SaaS, custom ERP, AI automation, cloud, SEO and performance marketing.";
+  "Software and digital growth company: web and mobile apps, SaaS, custom ERP, AI automation, cloud, SEO and performance marketing.";
 export const EXTENDED_TAGLINE = "Building Next Generation Software: web, mobile, ERP, AI, cloud & digital growth.";
 
 // BreadcrumbList for an inner page; Home is always the first step. URLs are absolute on SITE_URL.

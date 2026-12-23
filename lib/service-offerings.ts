@@ -171,7 +171,7 @@ export const SERVICE_OFFERINGS: ServiceOffering[] = [
 
     cmd: "codtk launch campaign --goal leads --budget monthly",
     description:
-      "Performance marketing: paid campaigns on the platforms that fit your business, measured by the leads and sales they bring rather than clicks. Tracking is set up first, so every rupee or dollar spent can be traced to a result.",
+      "Performance marketing: paid campaigns on the platforms that fit your business, measured by the leads and sales they bring rather than clicks. Tracking is set up first, so every dollar you spend can be traced to a result.",
     deliverables: [
       "A plan: which platforms, which audience, what budget",
       "Tracking set up first, so you see which ads bring enquiries",
@@ -274,14 +274,14 @@ export const ENGAGEMENT_MODELS: {
   featured?: boolean;
 }[] = [
   {
-    title: "Fixed-price project",
+    title: "Fixed-price build",
     text: "One agreed result at one fixed price, agreed in writing first. You pay in stages, for example 30% / 40% / 30%.",
     fit: "Best for a new website or app",
     cta: "Scope a Project",
     icon: "fixed",
   },
   {
-    title: "Dedicated team",
+    title: "Your own product team",
     text: "Your own CodTK team working on your plans month by month, with a weekly demo and a shared chat for quick decisions.",
     fit: "Best for products that keep growing",
     cta: "Discuss a Team",
@@ -289,7 +289,7 @@ export const ENGAGEMENT_MODELS: {
     featured: true,
   },
   {
-    title: "Monthly support",
+    title: "Ongoing care",
     text: "We watch your product, fix problems, keep it secure and keep improving it, for a monthly fee. The first month of fixes after launch is free.",
     fit: "Best once your product is live",
     cta: "Arrange Support",
@@ -298,7 +298,7 @@ export const ENGAGEMENT_MODELS: {
 ];
 
 export const CONSULTING_MODEL = {
-  title: "Advice before you build",
+  title: "Strategy before code",
   text: "An outside engineer's view before you commit: what to build first, how to build it and what could go wrong, as a written plan.",
   fit: "Best before a big build",
 };

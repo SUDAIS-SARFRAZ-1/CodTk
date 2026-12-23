@@ -43,7 +43,7 @@ export function confirmationEmail(name: string) {
   const first = name.split(/\s/)[0];
   const hello = /^[\p{L}\p{M}'’-]{1,40}$/u.test(first) ? `Hi ${first},` : "Hi,";
   const thanks =
-    "Thanks for reaching out to CodTK. We've received your project details and an engineer will reply within 24 hours, Monday to Saturday (Pakistan time), with questions, an approach and a quote.";
+    "Thanks for reaching out to CodTK. We've received your project details and an engineer will reply within 24 hours, Monday to Saturday, with questions, an approach and a quote.";
   const link = 'style="color:#0052cc"';
   return {
     subject: "We got your project details | CodTK",

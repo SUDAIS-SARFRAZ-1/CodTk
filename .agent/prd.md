@@ -31,9 +31,9 @@ It also serves as a live demo of the team's work, so it must be fast, accessible
 
 - **Market:** Pakistan first, international (US/UK/EU/Gulf) second.
 - **Audience, in priority order:** startup founders (MVPs), SMBs and local businesses, then enterprises/agencies later (once registered and with client work), recruiters/partners as secondary.
-- **Why CodTK (hero and "Why CodTK" copy):** "Work directly with the engineers who build your product: clear scope, honest timelines and modern code, from a Lahore team that answers fast."
+- **Why CodTK (hero and "Why CodTK" copy):** "Work directly with the engineers who build your product: clear scope, honest timelines and modern code, from a team that answers fast."
 - **Response promise:** reply within 24 hours, Monday to Saturday (PKT).
-- **Target keywords:** "software company Lahore", "software house Lahore", "custom software development Pakistan", "MERN stack development agency".
+- **Target keywords:** "software development company", "custom software development", "MERN stack development agency". Since 2026-12-23 the site names no location (founder's decision): "Lahore" and "Pakistan" appear only in the Privacy Policy and Terms, which keep the real jurisdiction.
 - **Reference sites:** Devsinc, Systems Limited, NetSol. Borrow their structure (one clear hero promise with one primary CTA, services grid, case-study cards, closing CTA banner). Do not copy their stats walls, logo and award grids, or heavy "AI-native" wording. CodTK's angle is small, direct and honest.
 
 ## 3. Company facts (source of truth for copy)
@@ -44,7 +44,7 @@ It also serves as a live demo of the team's work, so it must be fast, accessible
 | Domain | codtk.com, bought from Hostinger; to be connected to Vercel |
 | Email | Public: info@codtk.com, the only address shown on the site since Nov 26, 2026 (contact@ receives form leads; support@ and hr@ also exist; admin@ is internal, never shown). All forward to codtk.official@gmail.com via Cloudflare Email Routing; form leads are sent to contact@codtk.com |
 | Phone / WhatsApp | +92 314 6397321 (same number; tap-to-call and wa.me/923146397321). Replaced +92 301 9492010 on Nov 19, 2026 |
-| Location | "Lahore, Pakistan · Remote team, serving clients worldwide". No street address |
+| Location | Not shown on the site (founder, 2026-12-23): "Remote team, serving clients worldwide". Only the Privacy Policy and Terms name Lahore, Pakistan. No street address |
 | Registration | Not registered. No SECP/NTN shown |
 | Founder | Sudais Sarfraz, Software Engineering graduate, University of Central Punjab (UCP), 2026. No photo. Links to portfolio, LinkedIn, GitHub **(pending input: URLs)** |
 | Team | Presented as "the CodTK team", grouped by function (frontend, backend, DevOps). No headcount, no individual profiles, no photos |
@@ -111,13 +111,13 @@ Engagement model (FR-13):
 
 ### 6.7 Contact
 - Form fields: name, email, project type (services + Other), message, and an optional PRD/SRS upload (one PDF or Word file, up to 4 MB, checked on the server and sent as an email attachment; never stored). No budget field (founder, Nov 26, 2026).
-- WhatsApp link and tap-to-call for +92 314 6397321, info@codtk.com, LinkedIn/Instagram/Facebook/WhatsApp icons, a Google Calendar booking link (30-minute Google Meet call, Mon–Sat 9am–5pm PKT), "Lahore, Pakistan · Remote team, serving clients worldwide", reply promise, Privacy/Terms links.
+- WhatsApp link and tap-to-call for +92 314 6397321, info@codtk.com, LinkedIn/Instagram/Facebook/WhatsApp icons, a Google Calendar booking link (30-minute Google Meet call, Mon–Sat; the page shows times in the visitor's own time zone), "Remote team, serving clients worldwide", reply promise, Privacy/Terms links.
 
 ### 6.8 Privacy Policy and Terms of Use
 Claude drafts both from a template for founder review. They cover Pakistani law and international clients (GDPR). The Privacy Policy must name every processor of visitor data: Resend (email), Google Sheets (lead storage), Slack (notifications, if enabled), Cloudflare Turnstile (spam check), Vercel Analytics and Speed Insights (cookieless), Google Calendar (consultation booking).
 
 ### 6.9 Footer
-Navigation, the one-line description, LinkedIn/Instagram/Facebook/WhatsApp icons (new tab), info@codtk.com, phone, "Lahore, Pakistan · Remote team, serving clients worldwide", Privacy/Terms links, "© 2026 CodTK · Code. Design. Deliver. · info@codtk.com · +92 314 6397321". No registration number.
+Navigation, the one-line description, LinkedIn/Instagram/Facebook/WhatsApp icons (new tab), info@codtk.com, phone, "Remote team, serving clients worldwide", Privacy/Terms links, "© 2026 CodTK · Code. Design. Deliver. · info@codtk.com · +92 314 6397321". No registration number.
 
 ### 6.10 404
 Branded page with a short message and "Get a Quote" and "Go home" CTAs.

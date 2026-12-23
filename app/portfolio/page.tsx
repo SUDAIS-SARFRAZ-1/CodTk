@@ -6,7 +6,7 @@ import { PROJECTS } from "@/lib/projects";
 import { Btn, PageHero, WindowBar } from "@/components/codtk/primitives";
 import { CtaBanner } from "@/components/codtk/CtaBanner";
 
-export const metadata: Metadata = pageMetadata("/portfolio", "Portfolio & Case Studies | CodTK", "Case studies from CodTK, a software company in Lahore. MindMesh, an AI project-planning system, with its full source code public on GitHub.");
+export const metadata: Metadata = pageMetadata("/portfolio", "Portfolio & Case Studies | CodTK", "Case studies from CodTK, a custom software company. MindMesh, an AI project-planning system, with its full source code public on GitHub.");
 
 // Design system PortfolioPage: the first project spans the full width, the next sits beside an
 // invitation card. Its service filters are left out until there is more than one project to filter.
@@ -18,7 +18,7 @@ export default function PortfolioPage() {
         path="/portfolio"
         title={
           <>
-            Selected work.
+            Built, shipped and open to inspect.
           </>
         }
         intro="Projects with public source code or a live demo, so you can check the work yourself. Client work is added only with the client's written permission."
@@ -70,14 +70,14 @@ export default function PortfolioPage() {
                   {"// next project"}
                 </p>
                 <h2 className="ctk-h2" style={{ marginTop: 20 }}>
-                  Your product, built next.
+                  Your product is next.
                 </h2>
                 <p className="ctk-sm" style={{ marginTop: 16 }}>
                   We both sign a privacy agreement (NDA) before every project, and everything we built is yours once it&apos;s paid in full.
                 </p>
               </div>
               <div className="ctk-actions">
-                <Btn href="/contact">Start a Project</Btn>
+                <Btn href="/contact">Get a fixed quote</Btn>
               </div>
             </div>
           </div>

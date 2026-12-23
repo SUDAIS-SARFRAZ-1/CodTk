@@ -4,11 +4,11 @@ import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
 import { ArrowLink, Btn, Chips, IconTile, PageHero, SectionHead } from "@/components/codtk/primitives";
 import { CtaBanner } from "@/components/codtk/CtaBanner";
-import { LahoreCard } from "@/components/about/LahoreCard";
+import { StudioCard } from "@/components/about/StudioCard";
 import { TeamDiagram } from "@/components/about/TeamDiagram";
 import { TECH_STACK } from "@/lib/tech-stack";
 
-export const metadata: Metadata = pageMetadata("/about", "About CodTK | Software & Digital Growth Partner", "CodTK is a software and digital growth company in Lahore, Pakistan, founded in 2026: a remote team of engineers serving startups and businesses worldwide.");
+export const metadata: Metadata = pageMetadata("/about", "About CodTK | Software & Digital Growth Partner", "CodTK is a software and digital growth company founded in 2026: a remote team of engineers serving startups and businesses worldwide.");
 
 // `tone` picks a colour from the sv-tone set; `icon` is a 24×24 line icon.
 type Tile = { tone: string; icon: ReactNode };
@@ -31,7 +31,7 @@ const FUNCTIONS: (Tile & { name: string; text: string })[] = [
 
 const STORY = [
   "So we keep it direct. You work with the engineers who build your product, the price and plan are agreed in writing before work starts, and we take on any kind of software, from a first website to a full platform with its own app.",
-  "We are built for startup founders and small businesses in Pakistan first, and for clients abroad who want to talk directly to the people building their product.",
+  "We work with startup founders and growing businesses worldwide who want to talk directly to the people building their product.",
 ];
 
 // Same copy as the LinkedIn page (founder's brief, 2026-11-19), so every channel tells one story.
@@ -52,11 +52,11 @@ const WHY: [string, string][] = [
 
 const MISSION_VISION = [
   ["Mission", "To build reliable software that makes our clients' work easier and helps them grow."],
-  ["Vision", "To be the software team from Pakistan that businesses trust most."],
+  ["Vision", "To be the software team that businesses trust most."],
 ];
 
 
-// About page: hero with the live Lahore card, story, mission and vision, values, the team as a
+// About page: hero with the "where we work" card, story, mission and vision, values, the team as a
 // connected diagram, technical expertise and the site's closing CTA.
 export default function AboutPage() {
   return (
@@ -65,26 +65,26 @@ export default function AboutPage() {
         crumb="About"
         path="/about"
         titleClassName="sv-h1"
-        title={<>A small team that does it properly.</>}
-        intro="CodTK is a software and digital growth company based in Lahore, Pakistan, working with startups and businesses worldwide. We build websites, apps and business software, and help businesses move online and grow. Founded in 2026, we're a remote team covering design, building, AI and hosting."
+        title={<>A focused team that builds it right.</>}
+        intro="CodTK is a software and digital growth company working with startups and businesses worldwide. We build websites, apps and business software, and help businesses move online and grow. Founded in 2026, we're a remote team covering design, building, AI and hosting."
         actions={
           <>
             <Btn href="/contact">
-              Start a Project
+              Get a fixed quote
             </Btn>
             <a className="ctk-link" href="#team">
               Meet the team
             </a>
           </>
         }
-        aside={<LahoreCard />}
+        aside={<StudioCard />}
       />
 
       <section className="ctk-sec sv-sec" data-section="story" aria-labelledby="ab-story-h">
         <div className="ctk-wrap ab-story">
           <div className="ab-story__head">
             <h2 id="ab-story-h" className="sv-h2">
-              Started because good ideas deserve good builders.
+              Good ideas deserve great builders.
             </h2>
           </div>
           <div className="ab-story__body">
@@ -122,13 +122,13 @@ export default function AboutPage() {
             titleClassName="sv-h2"
             title={
               <>
-                Five steps, and one team through all of them.
+                One team, start to finish.
               </>
             }
           />
           <div className="cf-where__g">
             <article className="cf-card">
-              <h3>How we work</h3>
+              <h3>Our process</h3>
               <ol className="cf-list">
                 {HOW_WE_WORK.map(([b, t]) => (
                   <li key={b}>
@@ -140,7 +140,7 @@ export default function AboutPage() {
               <ArrowLink href="/process">The process in detail</ArrowLink>
             </article>
             <article className="cf-card">
-              <h3>Why CodTK</h3>
+              <h3>Why clients choose CodTK</h3>
               <ul className="cf-list">
                 {WHY.map(([b, t]) => (
                   <li key={b}>
@@ -161,7 +161,7 @@ export default function AboutPage() {
             titleClassName="sv-h2"
             title={
               <>
-                What we stand for.
+                The standards we work by.
               </>
             }
           />
@@ -183,10 +183,10 @@ export default function AboutPage() {
             titleClassName="sv-h2"
             title={
               <>
-                The people behind your product.
+                Meet the builders.
               </>
             }
-            intro="The CodTK team in Lahore covers the whole build. You talk directly to the engineers working on your product, from the first call to launch and after."
+            intro="One team covers the whole build, from design to launch. You talk directly to the engineers working on your product, from the first call to launch and after."
           />
           <TeamDiagram>
             {FUNCTIONS.map((f) => (
@@ -219,7 +219,7 @@ export default function AboutPage() {
             titleClassName="sv-h2"
             title={
               <>
-                The tools we use.
+                Built on a modern stack.
               </>
             }
           />

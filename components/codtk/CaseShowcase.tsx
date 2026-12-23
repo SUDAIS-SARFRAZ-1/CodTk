@@ -56,10 +56,10 @@ export function CaseShowcase() {
       <div className="ctk-wrap">
         <div className="ctk-head ctk-head--split">
           <h2 id="work-t" className="ctk-h2">
-            Work you can check for yourself.
+            Proof, not promises.
           </h2>
           <p className="ctk-p">
-            Built by our founder. Its code is public, so anyone can see how it&apos;s made.
+            Built by our founder, with the code public, so you can judge the work yourself.
           </p>
         </div>
         <Featured p={p} />

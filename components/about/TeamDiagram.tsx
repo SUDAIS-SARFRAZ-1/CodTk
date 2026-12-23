@@ -1,7 +1,7 @@
 "use client";
 
 import { type ReactNode, useEffect, useRef } from "react";
-import { LOCATION } from "@/lib/contact";
+import { REACH } from "@/lib/contact";
 
 // The team as a connected diagram: a hub above the function cards, with curved lines drawn from the
 // hub to each card (redrawn on resize only; no animation loop). The cards are server-rendered
@@ -63,7 +63,7 @@ export function TeamDiagram({ children }: { children: ReactNode }) {
       <svg className="ab-org__lines" ref={svg} aria-hidden="true" />
       <div className="ab-org__hub" data-theme="dark">
         <b>CodTK team</b>
-        <small>{LOCATION}</small>
+        <small>{REACH}</small>
       </div>
       <div className="ab-org__row">{children}</div>
     </div>
