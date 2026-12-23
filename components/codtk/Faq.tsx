@@ -52,7 +52,8 @@ export const HOME_FAQS: FaqItem[] = [
 export type FaqItem = { question: string; answer: ReactNode; plainText: string };
 
 // FAQ (design system FAQ): native details, first one open, plus FAQPage JSON-LD built from the same
-// items, so the markup only ever names questions visible on the page. Home uses its six defaults;
+// items, so the markup only ever names questions visible on the page. Each question is an h3 inside its
+// summary (allowed by HTML), so search and AI crawlers can pick out the question-and-answer pairs. Home uses its six defaults;
 // service pages and /faq pass their own.
 export function Faq({ items = HOME_FAQS }: { items?: FaqItem[] }) {
   const faqSchema = {
@@ -84,7 +85,7 @@ export function Faq({ items = HOME_FAQS }: { items?: FaqItem[] }) {
             {items.map((f, i) => (
               <details key={f.question} open={i === 0}>
                 <summary>
-                  {f.question}
+                  <h3 className="ctk-faq__q">{f.question}</h3>
                   <i aria-hidden="true" />
                 </summary>
                 <p className="a">{f.answer}</p>

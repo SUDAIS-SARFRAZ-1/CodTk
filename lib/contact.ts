@@ -18,6 +18,16 @@ export const BOOKING_URL =
 export const LOCATION = "Lahore, Pakistan";
 export const REACH = "Remote team, serving clients worldwide";
 
+// Founder as shown on About; also used in the Organization structured data and llms.txt, so search
+// engines and AI assistants can tie CodTK to a real person.
+export const FOUNDER = {
+  name: "Sudais Sarfraz",
+  initials: "SS",
+  credential: "Software Engineering, UCP (2026)",
+  portfolio: "https://sudaissarfraz.vercel.app/",
+  github: "https://github.com/SUDAIS-SARFRAZ-1",
+};
+
 export const SIGN_OFF = "Code. Design. Deliver.";
 export const ONE_LINER =
   "CodTK is a software and digital growth company working with startups and businesses worldwide.";

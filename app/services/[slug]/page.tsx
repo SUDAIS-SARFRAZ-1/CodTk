@@ -117,7 +117,7 @@ export default async function ServicePage({ params }: Props) {
           <ol className="cf-list">
             {PROCESS_STEPS.map((p) => (
               <li key={p.title}>
-                <b>{p.title}</b>
+                <h3 className="cf-list__h">{p.title}</h3>
                 {p.description}
               </li>
             ))}

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { BUSINESS_EMAIL, SOCIAL_LINKS, WHATSAPP_NUMBER_E164 } from "@/lib/contact";
+import { BUSINESS_EMAIL, FOUNDER, SOCIAL_LINKS, WHATSAPP_NUMBER_E164 } from "@/lib/contact";
 import { SITE_DESCRIPTION, SITE_URL } from "@/lib/seo";
 import { SERVICE_OFFERINGS } from "@/lib/service-offerings";
 import { JsonLd } from "@/components/codtk/JsonLd";
@@ -38,6 +38,9 @@ const homeSchema = {
       "@type": ["Organization", "ProfessionalService"],
       "@id": `${SITE_URL}/#organization`,
       name: "CodTK",
+      // Spellings people search for (Search Console shows the brand typed several ways), so engines
+      // treat them as the same company.
+      alternateName: ["CODTK", "Codtk"],
       url: SITE_URL,
       logo: `${SITE_URL}/icons/icon-512.png`,
       image: `${SITE_URL}/opengraph-image`,
@@ -46,6 +49,7 @@ const homeSchema = {
       email: BUSINESS_EMAIL,
       telephone: TELEPHONE,
       foundingDate: "2026",
+      founder: { "@id": `${SITE_URL}/#founder` },
       areaServed: "Worldwide",
       sameAs: SOCIAL_LINKS.filter((s) => s.url).map((s) => s.url),
       contactPoint: {
@@ -57,6 +61,15 @@ const homeSchema = {
         availableLanguage: "English",
       },
       knowsAbout: SERVICE_OFFERINGS.map((s) => s.title),
+    },
+    {
+      "@type": "Person",
+      "@id": `${SITE_URL}/#founder`,
+      name: FOUNDER.name,
+      url: FOUNDER.portfolio,
+      sameAs: [FOUNDER.github],
+      jobTitle: "Founder",
+      worksFor: { "@id": `${SITE_URL}/#organization` },
     },
     {
       "@type": "WebSite",
